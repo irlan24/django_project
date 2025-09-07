@@ -166,7 +166,7 @@ A API está configurada para trabalhar com aplicações React através do CORS. 
 
 ### Modal de Usuário
 - Interface modal automática na abertura da página
-- Campo de entrada para username
+- Campo de entrada para username (demonstrativa, não possui conexão ativa)
 - Validação frontend básica
 - Design responsivo com Bootstrap
 
